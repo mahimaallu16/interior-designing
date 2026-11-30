@@ -1,0 +1,52 @@
+/*universal selector for whole page*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*font family*/
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Header section */
+header {
+    width: 100%;
+    background-color: #f5f0e8;
+    padding: 15px 50px;
+}
+
+/* Header container */
+.head-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    width: 100px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style-type: none;
+}
+
+.nav-links li {
+    color: #49392e;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.nav-links li:hover {
+    color: #b18455;
+}
