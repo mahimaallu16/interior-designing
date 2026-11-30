@@ -26,10 +26,11 @@ header {
 /* Logo */
 .logo {
     width: 100px;
-    height: 60px;
-    object-fit: contain;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
 }
-
 /* Navigation links */
 .nav-links {
     display: flex;
@@ -42,7 +43,6 @@ header {
     color: #49392e;
     font-size: 16px;
     font-weight: 500;
-    cursor: pointer;
     transition: color 0.3s ease;
 }
 
