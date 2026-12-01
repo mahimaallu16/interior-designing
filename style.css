@@ -76,6 +76,8 @@ header {
     min-height: 600px;
 }
 
+/* Left-side container for hero text content */
+
 .home-hero-content {
     width: 45%;
     display: flex;
@@ -84,11 +86,15 @@ header {
     gap: 25px;
 }
 
+/* Small introductory tagline above the heading */
+
 .home-hero-tagline {
     color: #A47C58;
     font-size: 15px;
     font-weight: bold;
 }
+
+/* Main heading of the hero section */
 
 .home-hero-heading {
     color: #493629;
@@ -97,12 +103,16 @@ header {
     font-weight: normal;
 }
 
+/* Decorative horizontal line below the heading */
+
 .home-hero-divider {
     width: 60px;
     height: 2px;
     background-color: #A47C58;
     border: none;
 }
+
+/* Hero section description */
 
 .home-hero-description {
     color: #493629;
@@ -121,6 +131,8 @@ header {
     transition: 0.3s;
 }
 
+/* Discover Your Space button hover effect */
+
 .home-hero-button:hover {
     background-color: #A47C58;
     color: #493629;
@@ -131,6 +143,8 @@ header {
     width: 50%;
     margin: 0;
 }
+
+/* Hero image size and rounded corners */
 
 .home-hero-image {
     width: 100%;
@@ -145,12 +159,16 @@ header {
     text-align: center;
 }
 
+/* Small introductory tagline for the room gallery */
+
 .home-room-tagline {
     color: #A47C58;
     font-size: 14px;
     font-weight: bold;
     margin-bottom: 15px;
 }
+
+/* Main heading of the room gallery */
 
 .home-room-heading {
     color: #493629;
@@ -159,6 +177,8 @@ header {
     font-weight: normal;
     margin-bottom: 15px;
 }
+
+/* Description below the room gallery heading */
 
 .home-room-description {
     color: #493629;
@@ -185,6 +205,8 @@ header {
     transition: 0.3s;
 }
 
+/* Hover effect to lift the card and display a shadow */
+
 .home-room-card:hover {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     transform: translateY(-5px);
@@ -198,6 +220,8 @@ header {
     border-radius: 8px 8px 0 0;
 }
 
+/* Room name displayed below each image */
+
 .home-room-title {
     color: #493629;
     font-family: Georgia, serif;
@@ -205,6 +229,8 @@ header {
     font-weight: normal;
     margin: 20px 0 10px;
 }
+
+/* Short description of each room */
 
 .home-room-text {
     color: #493629;
@@ -575,10 +601,6 @@ section[id] {
         padding: 10px 0;
     }
 }
-
-/* ========================= */
-/* Tablet Responsive Design */
-/* ========================= */
 
 @media screen and (min-width: 768px) and (max-width: 1023px) {
 
