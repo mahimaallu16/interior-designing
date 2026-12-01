@@ -50,12 +50,14 @@ header {
 .nav-links li:hover {
     color: #d4b896;
 }
-
+/* HOME PAGE SECTION */
+/* Background color and font for the home page */
 .home-page {
     background-color: #F3EDE4;
     font-family: Arial, sans-serif;
     color: #493629;
 }
+/* Main hero container to arrange content and image */
 .home-hero-section {
     display: flex;
     flex-direction: row;
@@ -69,6 +71,8 @@ header {
     box-sizing: border-box;
 }
 
+/* Left-side container for hero text content */
+
 .home-hero-content {
     width: 45%;
     display: flex;
@@ -77,12 +81,16 @@ header {
     gap: 25px;
 }
 
+/* Small introductory tagline above the heading */
+
 .home-hero-tagline {
     color: #A47C58;
     font-size: 15px;
     font-weight: bold;
     margin: 0;
 }
+
+/* Main heading of the hero section */
 
 .home-hero-heading {
     color: #493629;
@@ -92,6 +100,8 @@ header {
     margin: 0;
 }
 
+/* Decorative horizontal line below the heading */
+
 .home-hero-divider {
     width: 60px;
     height: 2px;
@@ -100,11 +110,15 @@ header {
     margin: 0;
 }
 
+/* Hero section description */
+
 .home-hero-description {
     color: #493629;
     font-size: 18px;
     margin: 0;
 }
+
+/* Discover Your Space button styling */
 
 .home-hero-button {
     background-color: #493629;
@@ -119,21 +133,30 @@ header {
     transition: 0.3s;
 }
 
+/* Discover Your Space button hover effect */
+
 .home-hero-button:hover {
     background-color: #A47C58;
     color: #493629;
 }
+
+/* Right-side container for the hero image */
 
 .home-hero-image-container {
     width: 50%;
     margin: 0;
 }
 
+/* Hero image size and rounded corners */
+
 .home-hero-image {
     width: 100%;
     height: auto;
     border-radius: 8px;
 }
+
+/* Main room gallery section background and spacing */
+
 .home-room-section {
     background-color: #FFFFF0;
     padding-top: 60px;
@@ -143,6 +166,8 @@ header {
     text-align: center;
 }
 
+/* Small introductory tagline for the room gallery */
+
 .home-room-tagline {
     color: #A47C58;
     font-size: 14px;
@@ -150,6 +175,8 @@ header {
     margin-top: 0;
     margin-bottom: 15px;
 }
+
+/* Main heading of the room gallery */
 
 .home-room-heading {
     color: #493629;
@@ -160,12 +187,16 @@ header {
     margin-bottom: 15px;
 }
 
+/* Description below the room gallery heading */
+
 .home-room-description {
     color: #493629;
     font-size: 17px;
     margin-top: 0;
     margin-bottom: 40px;
 }
+
+/* Flexbox container to arrange all room cards */
 
 .home-room-grid {
     display: flex;
@@ -176,6 +207,8 @@ header {
     gap: 20px;
 }
 
+/* Individual room card styling */
+
 .home-room-card {
     background-color: #F3EDE4;
     width: 22%;
@@ -185,10 +218,14 @@ header {
     transition: 0.3s;
 }
 
+/* Hover effect to lift the card and display a shadow */
+
 .home-room-card:hover {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     transform: translateY(-5px);
 }
+
+/* Maintain equal image heights without stretching */
 
 .home-room-image {
     width: 100%;
@@ -197,6 +234,8 @@ header {
     border-top-left-radius: 8px;
     border-top-right-radius: 8px;
 }
+
+/* Room name displayed below each image */
 
 .home-room-title {
     color: #493629;
@@ -207,6 +246,8 @@ header {
     margin-bottom: 10px;
 }
 
+/* Short description of each room */
+
 .home-room-text {
     color: #493629;
     font-size: 15px;
@@ -215,7 +256,13 @@ header {
     margin-top: 0;
     margin-bottom: 0;
 }
+
+/* RESPONSIVE DESIGN - MOBILE DEVICES
+   Screen width up to 767px*/
+
 @media screen and (max-width: 767px) {
+
+    /* Mobile hero section layout */
     .home-hero-section {
         flex-direction: column;
         padding-top: 30px;
@@ -253,6 +300,9 @@ header {
     .home-hero-image-container {
         width: 100%;
     }
+
+    /* Mobile room gallery layout */
+
     .home-room-section {
         padding-top: 35px;
         padding-bottom: 35px;
@@ -290,7 +340,12 @@ header {
         font-size: 14px;
     }
 }
+
+/* RESPONSIVE DESIGN - TABLET DEVICES
+   Screen width from 768px to 1023px */
+
 @media screen and (min-width: 768px) and (max-width: 1023px) {
+     /* Tablet hero section layout */
     .home-hero-section {
         flex-direction: row;
         padding-top: 40px;
@@ -357,7 +412,10 @@ header {
         font-size: 24px;
     }
 }
+/* RESPONSIVE DESIGN - LAPTOP AND DESKTOP
+   Screen width of 1024px and above */
 @media screen and (min-width: 1024px) {
+      /* Laptop and desktop hero section layout */
     .home-hero-content {
         width: 45%;
     }
