@@ -1,4 +1,4 @@
-# 🏡 Kiran Interiors – Interior Design Website
+# 🏡 Elevate Interiors – Interior Design Website
 
 ### Where Spaces Become Stories.
 
